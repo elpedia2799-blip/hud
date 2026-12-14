@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">HUDÀ NEWS</span><h1>{{ article.title }}</h1><p>{{ article.created_at.strftime('%d %B %Y') }}</p></div></section><section class="section-pad"><div class="container narrow article-body">{{ article.body|e|replace('\n','<br>')|safe }}</div></section>{% endblock %}
